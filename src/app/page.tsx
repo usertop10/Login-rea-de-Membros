@@ -9,7 +9,7 @@ export default function Home() {
   return (
     <main className="max-w-[780px] md:max-w-[640px] mx-auto my-6 px-3.5 pb-7">
       <section className="bg-white rounded-[22px] shadow-custom p-[18px] border border-border">
-        <div className="relative w-full aspect-[3/2] rounded-[18px] overflow-hidden shadow-lg">
+        <div className="relative w-11/12 mx-auto aspect-[3/2] rounded-[18px] overflow-hidden shadow-lg">
           <Image
             src="https://i.imgur.com/GUkPNBn.png"
             alt="Imagem de doces cor-de-rosa"
