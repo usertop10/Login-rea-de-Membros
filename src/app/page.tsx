@@ -3,8 +3,8 @@ import { Button } from '@/components/ui/button';
 import { Separator } from '@/components/ui/separator';
 
 export default function Home() {
-  const userEmail = 'o e-mail que você usou na compra';
-  const password = '2025';
+  const userEmail = 'confeiteiralurdes@gmail.com';
+  const password = 'meusrecheios2025';
 
   return (
     <main className="max-w-[780px] md:max-w-[640px] mx-auto my-6 px-3.5 pb-7">
@@ -23,7 +23,7 @@ export default function Home() {
           <div className="text-[22px] font-extrabold tracking-[0.2px]">🍓 Uhuul. Compra Confirmada! 🎉</div>
           <div className="mt-1.5 text-lg text-[#d12a7b] italic font-bold">Obrigada por confiar em mim, sua linda! ❤</div>
           <div className="mt-2.5 text-base">Você agora tem acesso completo ao mundo mágico dos</div>
-          <div className="text-base"><strong>✨ Receitas sem Fogo ✨</strong></div>
+          <div className="text-base"><strong>✨ Recheios da Vovó ✨</strong></div>
           <div className="mt-1.5 text-[15px] text-foreground">Chega de fogão! Agora é só meter a colher e brilhar nos doces! 🍰🍓</div>
         </div>
       </section>
@@ -45,7 +45,9 @@ export default function Home() {
             <div className="w-[34px] h-[34px] grid place-items-center bg-[#f6f0f4] border border-[#ead3df] rounded-[10px] text-xl">🔑</div>
             <div className="font-extrabold text-lg">Senha:</div>
           </div>
-          <span className="inline-block bg-[#ffe7b3] border border-[#f4d77f] rounded-full py-2.5 px-[18px] font-black tracking-[0.8px] text-lg ml-11 text-black">{password}</span>
+          <div className="text-center">
+            <span className="inline-block bg-[#ffe7b3] border border-[#f4d77f] rounded-full py-2.5 px-[18px] font-black tracking-[0.8px] text-lg text-black">{password}</span>
+          </div>
         </div>
         
         <Button className="mt-2 bg-rosa-botao hover:bg-rosa-botao-hover text-white border-none w-full py-4 px-[18px] rounded-[28px] text-lg font-black shadow-button transition-transform active:translate-y-px h-auto">
@@ -62,7 +64,7 @@ export default function Home() {
         <p className="my-1.5">Se precisar de ajuda, é só me chamar no suporte 💬</p>
         <p className="my-1.5">Te desejo muitas vendas e elogios nos seus docinhos!</p>
         <p className="mt-1.5 text-lg font-extrabold">Um beijo doce,</p>
-        <p className="text-lg font-extrabold">🍓 <span className="text-[#d12a7b]">Confeiteira Maria Silva</span> ❤</p>
+        <p className="text-lg font-extrabold">🍓 <span className="text-[#d12a7b]">Confeiteira Lurdes</span> ❤</p>
       </footer>
     </main>
   );
