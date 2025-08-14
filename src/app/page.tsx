@@ -11,7 +11,7 @@ export default function Home() {
       <section className="bg-white rounded-[22px] shadow-custom p-[18px] border border-border">
         <div className="relative w-full aspect-[3/2] rounded-[18px] overflow-hidden shadow-lg">
           <Image
-            src="https://placehold.co/1200x800.png"
+            src="https://i.imgur.com/GUkPNBn.png"
             alt="Imagem de doces cor-de-rosa"
             fill
             className="object-cover"
