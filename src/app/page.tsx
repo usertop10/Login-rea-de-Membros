@@ -62,7 +62,7 @@ export default function Home() {
         <p className="m-0 text-[15px] leading-snug">Salva esse link nos favoritos e anota a senha num lugar seguro, tá? 🗒 Assim você acessa rapidinho sempre que quiser adoçar sua vida!</p>
       </section>
 
-      <footer className="text-center text-[#8b8b8b] my-[18px] mx-2 text-sm">
+      <footer className="text-center text-muted-foreground my-[18px] mx-2 text-sm">
         <p className="my-1.5">Se precisar de ajuda, é só me chamar no suporte 💬</p>
         <p className="my-1.5">Te desejo muitas vendas e elogios nos seus docinhos!</p>
         <p className="mt-1.5 text-lg font-extrabold">Um beijo doce,</p>
