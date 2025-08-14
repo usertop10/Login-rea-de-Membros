@@ -37,7 +37,9 @@ export default function Home() {
             <div className="w-[34px] h-[34px] grid place-items-center bg-[#f6f0f4] border border-[#ead3df] rounded-[10px] text-xl">👤</div>
             <div className="font-extrabold text-lg">Conecte-se:</div>
           </div>
-          <div className="text-muted-foreground text-sm ml-11">{userEmail}</div>
+          <div className="text-center">
+             <span className="inline-block bg-[#ffe7b3] border border-[#f4d77f] rounded-full py-2.5 px-[18px] font-black tracking-[0.8px] text-lg text-black">{userEmail}</span>
+          </div>
         </div>
 
         <div className="bg-white border border-[#f2d7e3] rounded-2xl p-4 my-3">
