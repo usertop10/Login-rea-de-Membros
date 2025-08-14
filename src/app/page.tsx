@@ -1,10 +1,22 @@
+'use client';
+
 import Image from 'next/image';
 import { Button } from '@/components/ui/button';
-import { Separator } from '@/components/ui/separator';
+import { useToast } from '@/hooks/use-toast';
+import { Copy } from 'lucide-react';
 
 export default function Home() {
   const userEmail = 'confeiteiralurdes@gmail.com';
   const password = 'meusrecheios2025';
+  const { toast } = useToast();
+
+  const handleCopy = (textToCopy: string, fieldName: string) => {
+    navigator.clipboard.writeText(textToCopy);
+    toast({
+      title: `${fieldName} copiado!`,
+      description: `O ${fieldName.toLowerCase()} foi copiado para a área de transferência.`,
+    });
+  };
 
   return (
     <main className="max-w-[780px] md:max-w-[640px] mx-auto my-6 px-3.5 pb-7">
@@ -37,8 +49,11 @@ export default function Home() {
             <div className="w-[34px] h-[34px] grid place-items-center bg-[#f6f0f4] border border-[#ead3df] rounded-[10px] text-xl">👤</div>
             <div className="font-extrabold text-lg">Conecte-se:</div>
           </div>
-          <div className="text-center">
+          <div className="flex justify-center items-center gap-2">
              <span className="inline-block bg-[#ffe7b3] border border-[#f4d77f] rounded-full py-2.5 px-[18px] font-black tracking-[0.8px] text-lg text-black">{userEmail}</span>
+             <Button variant="ghost" size="icon" onClick={() => handleCopy(userEmail, 'E-mail')}>
+                <Copy className="h-5 w-5 text-muted-foreground" />
+             </Button>
           </div>
         </div>
 
@@ -47,8 +62,11 @@ export default function Home() {
             <div className="w-[34px] h-[34px] grid place-items-center bg-[#f6f0f4] border border-[#ead3df] rounded-[10px] text-xl">🔑</div>
             <div className="font-extrabold text-lg">Senha:</div>
           </div>
-          <div className="text-center">
+           <div className="flex justify-center items-center gap-2">
             <span className="inline-block bg-[#ffe7b3] border border-[#f4d77f] rounded-full py-2.5 px-[18px] font-black tracking-[0.8px] text-lg text-black">{password}</span>
+            <Button variant="ghost" size="icon" onClick={() => handleCopy(password, 'Senha')}>
+                <Copy className="h-5 w-5 text-muted-foreground" />
+             </Button>
           </div>
         </div>
         
@@ -62,7 +80,7 @@ export default function Home() {
         <p className="m-0 text-[15px] leading-snug">Salva esse link nos favoritos e anota a senha num lugar seguro, tá? 🗒 Assim você acessa rapidinho sempre que quiser adoçar sua vida!</p>
       </section>
 
-      <footer className="text-center text-muted-foreground my-[18px] mx-2 text-sm">
+      <footer className="text-center text-foreground my-[18px] mx-2 text-sm">
         <p className="my-1.5">Se precisar de ajuda, é só me chamar no suporte 💬</p>
         <p className="my-1.5">Te desejo muitas vendas e elogios nos seus docinhos!</p>
         <p className="mt-1.5 text-lg font-extrabold">Um beijo doce,</p>
