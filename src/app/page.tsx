@@ -7,7 +7,7 @@ import { Copy } from 'lucide-react';
 
 export default function Home() {
   const userEmail = 'confeiteiralurdes@gmail.com';
-  const password = 'meusrecheios2025';
+  const password = 'meuproduto2025';
   const { toast } = useToast();
 
   const handleCopy = (textToCopy: string, fieldName: string) => {
@@ -70,9 +70,11 @@ export default function Home() {
           </div>
         </div>
         
-        <Button className="mt-2 bg-rosa-botao hover:bg-rosa-botao-hover text-white border-none w-full py-4 px-[18px] rounded-[28px] text-lg font-black shadow-button transition-transform active:translate-y-px h-auto">
-          💖 ENTRE AGORA 💖
-        </Button>
+        <a href="https://mebrosrecheiosdavovo.netlify.app/" target="_blank" rel="noopener noreferrer">
+          <Button className="mt-2 bg-rosa-botao hover:bg-rosa-botao-hover text-white border-none w-full py-4 px-[18px] rounded-[28px] text-lg font-black shadow-button transition-transform active:translate-y-px h-auto">
+            💖 ENTRE AGORA 💖
+          </Button>
+        </a>
       </section>
 
       <section className="mt-[18px] bg-amarelo-card border border-[#eed27d] rounded-[22px] shadow-custom py-4 px-[18px]">
